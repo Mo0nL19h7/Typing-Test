@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<!-- saved from url=(0084)file:///C:/Users/p5537/AppData/Local/Temp/Rar$EXa11940.3435.rartemp/Typing_Test.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monochrome Typing Test - Roboto Mono Font</title>
+    <!-- Load Tailwind CSS Play CDN (Fixes the "module is not defined" error) -->
+    <script src="./Monochrome Typing Test - Roboto Mono Font_files/saved_resource"></script>
+    <!-- Load Lucide Icons for the restart button -->
+    <script src="./Monochrome Typing Test - Roboto Mono Font_files/lucide@latest"></script>
+    <!-- Load Chart.js for reliable charting -->
+    <script src="./Monochrome Typing Test - Roboto Mono Font_files/chart.umd.min.js"></script>
+    
+    <!-- Use Roboto Mono font for everything -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&display=swap');
+        body {
+            /* Set the main body font to Roboto Mono */
+            font-family: 'Roboto Mono', monospace;
+            /* Allow selection for copy/paste, but still limit interaction on words */
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none; 
+            scroll-behavior: smooth;
+        }
+        /* Ensure the typing area uses the monospace font properties */
+        #word-display {
+            font-family: 'Roboto Mono', monospace;
+        }
+
+        /* Custom scrollbar for monochrome aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4b5563; /* Gray-600 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937; /* Gray-800 */
+        }
+        /* Hide default focus outline and use custom one */
+        :focus {
+            outline: none;
+        }
+        /* Ensure the input field covers the words container to capture clicks/focus */
+        #typing-input {
+            opacity: 0;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            outline: none;
+            z-index: 10;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.absolute{position:absolute}.relative{position:relative}.left-0{left:0px}.top-0{top:0px}.z-10{z-index:10}.z-20{z-index:20}.-mt-2{margin-top:-0.5rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:0.25rem}.inline-block{display:inline-block}.flex{display:flex}.hidden{display:none}.h-40{height:10rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-64{height:16rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-0\.5{width:0.125rem}.w-1\/3{width:33.333333%}.w-5{width:1.25rem}.w-full{width:100%}.min-w-\[140px\]{min-width:140px}.max-w-4xl{max-width:56rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.cursor-text{cursor:text}.select-none{-webkit-user-select:none;user-select:none}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.gap-2{gap:0.5rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-none{border-style:none}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-700\/50{border-color:rgb(55 65 81 / 0.5)}.bg-gray-300{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-800\/50{background-color:rgb(31 41 55 / 0.5)}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-gray-900\/50{background-color:rgb(17 24 39 / 0.5)}.bg-transparent{background-color:transparent}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.bg-gray-700\/50{background-color:rgb(55 65 81 / 0.5)}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.pt-16{padding-top:4rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-widest{letter-spacing:0.1em}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-50{--tw-text-opacity:1;color:rgb(249 250 251 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-green-300{--tw-text-opacity:1;color:rgb(134 239 172 / var(--tw-text-opacity, 1))}.opacity-100{opacity:1}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-gray-400{--tw-ring-opacity:1;--tw-ring-color:rgb(156 163 175 / var(--tw-ring-opacity, 1))}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-100{transition-duration:100ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.ease-linear{transition-timing-function:linear}.hover\:bg-gray-600:hover{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-700:hover{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.hover\:text-gray-200:hover{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.disabled\:opacity-50:disabled{opacity:0.5}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}.sm\:space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.sm\:space-y-0 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0px * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0px * var(--tw-space-y-reverse))}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:text-base{font-size:1rem;line-height:1.5rem}}</style></head>
+<body class="bg-gray-900 text-gray-200 min-h-screen flex flex-col items-center p-4 pt-16">
+
+    <div id="app" class="w-full max-w-4xl flex flex-col items-center space-y-6">
+        
+        <!-- Header -->
+        <header class="text-center">
+            <h1 class="text-4xl font-bold text-gray-50 mb-1">Typing Test</h1>
+            <p class="text-gray-400 text-lg mb-4">Made by Patt with Gemini.</p>
+            <p class="text-gray-400 text-base">Press <span class="bg-gray-800 px-1.5 py-0.5 rounded text-gray-300">Enter</span> or <span class="bg-gray-800 px-1.5 py-0.5 rounded text-gray-300">Tab</span> to reset.</p>
+        </header>
+
+        <!-- Status bar for WPM, Accuracy, and Timer -->
+        <div id="status-bar" class="w-full max-w-4xl flex justify-end -mt-2">
+            <div class="flex space-x-3 text-lg sm:text-xl font-semibold">
+                <span id="timer-display" class="bg-gray-700 text-gray-200 px-3 py-1 rounded-full shadow-lg transition-all duration-300">0s</span>
+                <span id="wpm-display" class="bg-gray-700 text-gray-200 px-3 py-1 rounded-full shadow-lg transition-all duration-300">0 WPM</span>
+                <span id="accuracy-display" class="bg-gray-700 text-gray-200 px-3 py-1 rounded-full shadow-lg transition-all duration-300">100%</span>
+            </div>
+        </div>
+
+        <!-- Word Display Area Container (Visible during typing, hidden when results show) -->
+        <div id="word-container" class="relative w-full max-w-4xl bg-transparent h-40 overflow-hidden">
+            
+            <!-- Word Display Content (Scrollable content inside the fixed height container) -->
+            <div id="word-display" class="p-4 text-2xl leading-relaxed h-full overflow-y-auto transition-all duration-300 cursor-text select-none"><span data-word-idx="0" class="whitespace-nowrap transition-colors duration-100 text-gray-50 inline-block relative"><span data-char-idx="0" class="">f</span><span data-char-idx="1" class="">o</span><span data-char-idx="2" class="">r</span><span data-char-idx="3" class="">m</span></span> <span data-word-idx="1" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">s</span><span data-char-idx="1" class="">h</span><span data-char-idx="2" class="">o</span><span data-char-idx="3" class="">u</span><span data-char-idx="4" class="">l</span><span data-char-idx="5" class="">d</span></span> <span data-word-idx="2" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">g</span><span data-char-idx="1" class="">e</span><span data-char-idx="2" class="">n</span><span data-char-idx="3" class="">e</span><span data-char-idx="4" class="">r</span><span data-char-idx="5" class="">a</span><span data-char-idx="6" class="">l</span></span> <span data-word-idx="3" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">o</span><span data-char-idx="1" class="">f</span></span> <span data-word-idx="4" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">l</span><span data-char-idx="1" class="">i</span><span data-char-idx="2" class="">n</span><span data-char-idx="3" class="">e</span></span> <span data-word-idx="5" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">a</span></span> <span data-word-idx="6" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">m</span><span data-char-idx="1" class="">a</span><span data-char-idx="2" class="">y</span></span> <span data-word-idx="7" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">y</span><span data-char-idx="1" class="">o</span><span data-char-idx="2" class="">u</span></span> <span data-word-idx="8" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">n</span><span data-char-idx="1" class="">e</span><span data-char-idx="2" class="">w</span></span> <span data-word-idx="9" class="whitespace-nowrap transition-colors duration-100 text-gray-500 inline-block relative"><span data-char-idx="0" class="">n</span><span data-char-idx="1" class="">a</span><span data-char-idx="2" class="">t</span><span data-char-idx="3" class="">i</span><span data-char-idx="4" class="">o</span><span data-char-idx="5" class="">n</span></span></div>
+            
+            <!-- Input Field - Completely invisible, absolute to cover the word display. -->
+            <input type="text" id="typing-input" class="absolute top-0 left-0 w-full h-full border-none outline-none z-10" autofocus="" maxlength="100" aria-label="Start typing here">
+                   
+            <!-- Cursor visual - only visible on the active letter -->
+            <div id="cursor" class="absolute h-6 w-0.5 bg-gray-300 transition-all duration-100 ease-linear pointer-events-none opacity-100 z-20" style="top: 23.2px; left: 16px; opacity: 1;"></div>
+        </div>
+        
+        <!-- RESULTS PANEL (Hidden during typing, visible after test completion) -->
+        <div id="results-panel" class="hidden w-full max-w-4xl p-6 flex flex-col items-center transition-opacity duration-500 ease-in-out">
+            
+            <h2 class="text-4xl font-extrabold text-gray-50 mb-6 tracking-widest uppercase">Test Complete!</h2>
+            
+            <div class="flex justify-center space-x-8 text-lg w-full mb-8">
+                <div class="p-3 bg-gray-700 rounded-xl shadow-lg w-1/3 min-w-[140px] text-center">
+                    <p class="text-gray-400 text-sm">WPM</p>
+                    <p id="final-wpm" class="text-5xl font-black text-green-300 mt-1">0</p>
+                </div>
+                <div class="p-3 bg-gray-700 rounded-xl shadow-lg w-1/3 min-w-[140px] text-center">
+                    <p class="text-gray-400 text-sm">Accuracy</p>
+                    <p id="final-accuracy" class="text-5xl font-black text-gray-200 mt-1">0%</p>
+                </div>
+            </div>
+
+            <!-- WPM Chart Container - Increased padding from p-2 to p-4 for better axis visibility -->
+            <div class="w-full">
+                <h3 class="text-sm font-semibold text-gray-400 mb-2">Progression (Time in seconds)</h3>
+                <div id="wpm-chart-container" class="w-full h-64 bg-gray-900/50 rounded-lg p-4 border border-gray-700">
+                    <canvas id="wpm-chart" class="w-full h-full"></canvas>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Restart Button -->
+        <button id="restart-button" class="flex items-center space-x-2 px-4 py-2 bg-gray-700 text-gray-300 rounded-lg shadow-md hover:bg-gray-600 transition duration-200 disabled:opacity-50" aria-label="Restart Test" disabled="">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rotate-ccw" class="lucide lucide-rotate-ccw w-5 h-5"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+            <span>Restart Test</span>
+        </button>
+
+        <!-- Options Panel -->
+        <div id="options-panel" class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-8 p-4 bg-gray-800/50 rounded-lg w-full max-w-xl shadow-xl border border-gray-700/50">
+            
+            <!-- Word Count Selector -->
+            <div class="flex flex-col flex-1">
+                <label class="text-sm font-semibold text-gray-400 mb-2">Words</label>
+                <div id="word-options" class="flex flex-wrap gap-2"><button data-type="word" data-value="10" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-600 text-gray-50 ring-2 ring-gray-400">10</button><button data-type="word" data-value="15" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">15</button><button data-type="word" data-value="25" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">25</button><button data-type="word" data-value="50" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">50</button><button data-type="word" data-value="100" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">100</button></div>
+            </div>
+
+            <!-- Time Limit Selector -->
+            <div class="flex flex-col flex-1">
+                <label class="text-sm font-semibold text-gray-400 mb-2">Time (Sec)</label>
+                <div id="time-options" class="flex flex-wrap gap-2"><button data-type="time" data-value="15" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">15s</button><button data-type="time" data-value="30" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">30s</button><button data-type="time" data-value="60" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">60s</button><button data-type="time" data-value="120" class="px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200">120s</button></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script type="module">
+        // --- Static Text from User Image (Used as the Dictionary Pool) ---
+        const STATIC_TEXT_WORDS = [
+            "the", "be", "of", "and", "a", "to", "in", "he", "have", "it", "for", "i", "with", "as", "not", "on", "she", "at", "by", "this", "we", "you", "do", "but", "or", "one", "say", "who", "can", "more", "if", "no", "man", "out", "other", "so", "what", "time", "up", "go", "about", "into", "new", "some", "take", "come", "use", "any", "work", "now", "may", "find", "many", "back", "down", "own", "those", "how", "life", "house", "last", "move", "same", "part", "turn", "real", "want", "point", "few", "ask", "late", "home", "large", "end", "open", "lead", "set", "plan", "run", "group", "play", "help", "line",
+            "they", "from", "would", "make", "when", "than", "could", "only", "year", "know", "get", "like", "then", "such", "give", "over", "think", "most", "day", "also", "way", "most", "before", "great", "long", "must", "should", "just", "each", "place", "very", "hand", "old", "write", "show", "both", "mean", "right", "thing", "another", "begin", "while", "number", "leave", "might", "form", "child", "since", "against", "person", "hold", "word", "face", "stand", "early", "course", "change",
+            "that", "which", "all", "will", "these", "see", "even", "where", "well", "good", "feel", "seem", "high", "too", "still", "nation", "tell", "here", "call", "off", "small", "without", "again", "order", "eye", "keep", "fact", "increase",
+            "there", "state", "first", "after", "look", "through", "people", "because", "little", "world", "become", "between", "need", "develop", "under", "general", "school", "never", "interest", "public", "follow", "during", "present", "consider", "program", "problem", "however", "system"
+        ];
+        
+        // --- State Management ---
+        const state = {
+            words: [],          
+            typedWords: [],     // Stores the user's input for each completed word (including errors)
+            wordCount: 10,      // Default: 10 words (used when timeLimit is 0)
+            timeLimit: 0,       // Default: 0 (Word mode)
+            
+            status: 'ready',    
+            timer: null,        
+            timeLeft: 0,        
+            startTime: 0,       
+
+            currentWordIndex: 0,
+            
+            // WPM Numerator: ONLY counts characters from perfectly completed words (incl. space)
+            totalPerfectKeystrokes: 0, 
+            
+            // History for WPM/Accuracy chart (stores { time: number, wpm: number, accuracy: number })
+            wpmHistory: [], 
+        };
+
+        const wordOptions = [10, 15, 25, 50, 100]; // Fixed word options
+        const timeOptions = [15, 30, 60, 120]; // Fixed time options
+        let wpmChartInstance = null; // Global Chart.js instance
+
+        // --- DOM Elements ---
+        const $wordContainer = document.getElementById('word-container');
+        const $wordDisplay = document.getElementById('word-display');
+        const $input = document.getElementById('typing-input');
+        const $cursor = document.getElementById('cursor');
+        const $timerDisplay = document.getElementById('timer-display');
+        const $wpmDisplay = document.getElementById('wpm-display');
+        const $accuracyDisplay = document.getElementById('accuracy-display');
+        const $wordOptions = document.getElementById('word-options');
+        const $timeOptions = document.getElementById('time-options');
+        const $resultsPanel = document.getElementById('results-panel');
+        const $restartButton = document.getElementById('restart-button');
+        
+        // --- Utility Functions ---
+        
+        /**
+         * Generates a list of random words.
+         */
+        function generateWords(count) {
+            $wordDisplay.innerHTML = `<span class="text-gray-500 italic">Generating ${count} random words...</span>`;
+            
+            const pool = STATIC_TEXT_WORDS;
+            const selectedWords = [];
+            
+            for (let i = 0; i < count; i++) {
+                const randomIndex = Math.floor(Math.random() * pool.length);
+                selectedWords.push(pool[randomIndex]);
+            }
+            
+            return selectedWords;
+        }
+
+        /**
+         * Renders the words in the word display area with their current status.
+         * FIX: Now joins words with a space ' ' and removes the word margin class.
+         */
+        function renderWords() {
+            const currentWord = state.words[state.currentWordIndex] || '';
+            const typedText = $input.value;
+            const currentCharIndex = typedText.length;
+
+            const wordSpans = state.words.map((word, wIdx) => {
+                let wordClass = 'whitespace-nowrap transition-colors duration-100 ';
+                
+                // Determine word color based on state
+                if (wIdx === state.currentWordIndex) {
+                    wordClass += 'text-gray-50'; // Active word (default color)
+                } else if (wIdx < state.currentWordIndex) {
+                    // Completed word color
+                    const isPerfect = isWordTypedPerfectly(wIdx);
+                    wordClass += isPerfect ? 'text-gray-600' : 'text-red-600/80'; 
+                } else {
+                    wordClass += 'text-gray-500'; // Future word (dimmer)
+                }
+
+                // Render characters up to the current word's length
+                const typedWord = state.typedWords[wIdx] || (wIdx === state.currentWordIndex ? typedText : '');
+
+                const chars = Array.from(word).map((char, cIdx) => {
+                    let charClass = '';
+                    
+                    if (wIdx <= state.currentWordIndex) {
+                        const inputChar = typedWord[cIdx];
+                        
+                        if (cIdx < typedWord.length) {
+                            // Typed characters: Apply color feedback (CORRECT or WRONG)
+                            charClass = (inputChar === char) ? 'text-gray-400' : 'text-red-400 bg-red-900/40 rounded-sm';
+                        } 
+                    }
+                    
+                    return `<span data-char-idx="${cIdx}" class="${charClass}">${char}</span>`;
+                }).join('');
+
+                let fullWordHtml = chars;
+                
+                // Handle incorrect extra characters (over-typed)
+                if (wIdx === state.currentWordIndex && typedText.length > word.length) {
+                    const excessText = typedText.slice(word.length);
+                    const excessSpans = Array.from(excessText).map(char => 
+                        // Display the actual character, marked as incorrect
+                        `<span class="text-red-400 bg-red-900/40 rounded-sm">${char}</span>`
+                    ).join('');
+                    
+                    fullWordHtml = chars + excessSpans;
+                }
+                // Handle incorrect extra characters for completed words
+                else if (wIdx < state.currentWordIndex && state.typedWords[wIdx].length > word.length) {
+                    const excessText = state.typedWords[wIdx].slice(word.length);
+                    const excessSpans = Array.from(excessText).map(char => 
+                        `<span class="text-red-400 bg-red-900/40 rounded-sm">${char}</span>`
+                    ).join('');
+                     fullWordHtml = chars + excessSpans;
+                }
+
+                // Removed 'mr-3' class as the join(' ') will handle the spacing
+                return `<span data-word-idx="${wIdx}" class="${wordClass} inline-block relative">${fullWordHtml}</span>`;
+            });
+            
+            // FIX: Join the word spans with a space ' '
+            $wordDisplay.innerHTML = wordSpans.join(' ');
+            
+            updateCursorPosition();
+            scrollToActiveWord();
+        }
+        
+        /**
+         * Checks if a word at a specific index was typed perfectly (used for coloring completed words).
+         * @param {number} index - Index of the word in state.words.
+         * @returns {boolean} True if the word was typed perfectly, false otherwise.
+         */
+        function isWordTypedPerfectly(index) {
+            const targetWord = state.words[index];
+            const typedWord = state.typedWords[index];
+            
+            if (!typedWord || targetWord.length !== typedWord.length) {
+                return false;
+            }
+            
+            for (let j = 0; j < targetWord.length; j++) {
+                if (targetWord[j] !== typedWord[j]) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+
+        /**
+         * Moves the cursor to the position of the next character to be typed.
+         */
+        function updateCursorPosition() {
+            const activeWordElement = $wordDisplay.querySelector(`[data-word-idx="${state.currentWordIndex}"]`);
+            if (!activeWordElement || state.status === 'finished') {
+                $cursor.style.opacity = '0';
+                return;
+            }
+
+            const typedLength = $input.value.length;
+            const displayPos = $wordContainer.getBoundingClientRect(); 
+            let cursorLeft = 0;
+            let cursorTop = 0;
+
+            // Determine if the word element is visible in the container before proceeding
+            const containerRect = $wordDisplay.getBoundingClientRect();
+            
+            if (activeWordElement.offsetTop < $wordDisplay.scrollTop || activeWordElement.offsetTop > $wordDisplay.scrollTop + containerRect.height) {
+                 // Element is outside the visible area, skip cursor update but allow typing
+                 $cursor.style.opacity = '0';
+                 return;
+            }
+
+            const allSpans = activeWordElement.querySelectorAll('span');
+            
+            if (typedLength === 0) {
+                // Position at the start of the first character
+                const targetElement = allSpans[0];
+                if (targetElement) {
+                    const { left, top } = targetElement.getBoundingClientRect();
+                    cursorLeft = left - displayPos.left;
+                    cursorTop = top - displayPos.top + 4;
+                }
+            } else {
+                // Position right after the last character typed
+                const lastTypedIndex = typedLength - 1;
+
+                // Find the character element corresponding to the last typed character. 
+                const allRenderedSpans = activeWordElement.parentElement.querySelector(`[data-word-idx="${state.currentWordIndex}"]`).querySelectorAll('span');
+                
+                let targetElement = null;
+                
+                if (lastTypedIndex < allRenderedSpans.length) {
+                    targetElement = allRenderedSpans[lastTypedIndex];
+                }
+
+                if (targetElement) {
+                    const { right, top } = targetElement.getBoundingClientRect();
+                    cursorLeft = right - displayPos.left;
+                    cursorTop = top - displayPos.top + 4;
+                } else if (allRenderedSpans.length > 0) {
+                    // Fallback to the end of the last visible character if calculation failed (for over-typed text)
+                    const lastVisible = allRenderedSpans[allRenderedSpans.length - 1];
+                    const { right, top } = lastVisible.getBoundingClientRect();
+                    cursorLeft = right - displayPos.left;
+                    cursorTop = top - displayPos.top + 4;
+                }
+            }
+
+            if (cursorLeft || cursorTop) {
+                $cursor.style.left = `${cursorLeft}px`;
+                $cursor.style.top = `${cursorTop}px`;
+                // Only show the cursor if the test is active
+                $cursor.style.opacity = state.status === 'typing' || state.status === 'ready' ? '1' : '0';
+            } else {
+                 $cursor.style.opacity = '0'; // Hide if unable to calculate position
+            }
+        }
+
+        /**
+         * Scrolls the word container to keep the active word visible.
+         */
+        function scrollToActiveWord() {
+            const activeWordElement = $wordDisplay.querySelector(`[data-word-idx="${state.currentWordIndex}"]`);
+            if (activeWordElement) {
+                const displayHeight = $wordDisplay.clientHeight;
+                const scrollTop = $wordDisplay.scrollTop;
+                const elementTop = activeWordElement.offsetTop;
+                const elementHeight = activeWordElement.offsetHeight;
+
+                // Scroll up if the word is above the visible area
+                if (elementTop < scrollTop) {
+                    $wordDisplay.scrollTop = elementTop;
+                }
+                // Scroll down if the word is below the visible area
+                else if (elementTop + elementHeight > scrollTop + displayHeight) {
+                    // Scroll enough to bring the word into view, keeping it near the top
+                    $wordDisplay.scrollTop = elementTop - 10; 
+                }
+            }
+        }
+
+        /**
+         * Starts the typing test timer.
+         */
+        function startTimer() {
+            if (state.timer) return; 
+
+            state.status = 'typing';
+            state.startTime = Date.now();
+            
+            // Set the timer based on the selected mode
+            if (state.timeLimit > 0) {
+                state.timeLeft = state.timeLimit;
+                $timerDisplay.textContent = `${state.timeLimit}s`;
+            } else {
+                state.timeLeft = Infinity; 
+                $timerDisplay.textContent = '0s';
+            }
+            
+            
+            state.timer = setInterval(() => {
+                // Calculate time elapsed since the start
+                const timeElapsed = Math.floor((Date.now() - state.startTime) / 1000);
+
+                if (state.timeLimit > 0) {
+                    state.timeLeft--;
+                    $timerDisplay.textContent = `${state.timeLeft}s`;
+                    // Pass the correct time elapsed to update WPM and history
+                    updateStats(timeElapsed);
+                    if (state.timeLeft <= 0) {
+                        endTest();
+                    }
+                } else {
+                    // Word mode
+                    $timerDisplay.textContent = `${timeElapsed}s`;
+                    updateStats(timeElapsed);
+                }
+            }, 1000);
+            
+            $restartButton.disabled = false;
+        }
+
+        /**
+         * Handles all input events from the hidden text field.
+         * This is the core game loop trigger for every keystroke.
+         */
+        function handleInput(event) {
+            if (state.status === 'finished') {
+                // Prevent typing after the test is finished
+                $input.value = '';
+                return;
+            }
+
+            // 1. Start timer if test is just beginning
+            if (state.status === 'ready') {
+                startTimer();
+            }
+
+            const typedText = $input.value;
+            
+            // 2. Check for space to advance word
+            if (typedText.endsWith(' ')) {
+                // Extract the word without the trailing space
+                const completedWord = typedText.trim(); 
+                
+                // Prevent advancing on just a space or if no word is left
+                if (completedWord.length > 0 && state.currentWordIndex < state.words.length) {
+                    advanceWord(completedWord);
+                    
+                    // Move to next word and clear input only if we advanced
+                    $input.value = ''; 
+                    
+                    // Check for test completion
+                    if (state.timeLimit === 0 && state.currentWordIndex >= state.words.length) {
+                        endTest();
+                        return;
+                    }
+                } else {
+                     // If they just typed a leading space, ignore it
+                    $input.value = '';
+                }
+            } 
+
+            // 3. Update stats and render on every input change (except after space clears the input)
+            if (state.status === 'typing' || state.status === 'ready') {
+                const timeElapsed = Math.floor((Date.now() - state.startTime) / 1000);
+                updateStats(timeElapsed);
+                renderWords();
+            }
+        }
+        
+        /**
+         * Handles the keydown event specifically to capture backspace outside of the standard 'input' event,
+         * allowing us to implement the "revert word" functionality.
+         */
+        document.addEventListener('keydown', (e) => {
+             // ENTER/TAB key logic to restart the test
+            if (e.key === 'Enter' || e.key === 'Tab') {
+                e.preventDefault(); 
+                
+                if (state.status === 'ready' || state.status === 'typing' || state.status === 'finished') {
+                    initTest();
+                } 
+            }
+            
+            // BACKSPACE key logic for moving to previous word
+            if (e.key === 'Backspace' && state.status !== 'finished') {
+                // If the input is empty AND we are not on the first word
+                if ($input.value === '' && state.currentWordIndex > 0) {
+                    e.preventDefault(); // Stop the default behavior (which would do nothing)
+                    
+                    // 1. Decrement the index to move back to the previous word
+                    state.currentWordIndex--;
+                    
+                    // 2. Pull the typed history for the previous word
+                    const lastTypedWord = state.typedWords.pop(); // Remove it from the completed history
+                    
+                    // 3. Calculate and remove the WPM credit given for the reversed word
+                    // Re-check perfection of the word being reversed using the stored typed value.
+                    const targetWord = state.words[state.currentWordIndex];
+                    let isReversedWordPerfect = isWordPerfectForWPM(lastTypedWord, targetWord, state.currentWordIndex);
+                    
+                    if (isReversedWordPerfect) {
+                        // Subtract word length
+                        state.totalPerfectKeystrokes -= targetWord.length; 
+                        
+                        // Subtract space, but only if it wasn't the final word
+                        const isFinalWord = state.timeLimit === 0 && state.currentWordIndex === state.words.length - 1;
+                        if (!isFinalWord) {
+                             state.totalPerfectKeystrokes -= 1;
+                        }
+                    }
+
+                    // 4. Set the input value to the retrieved word
+                    $input.value = lastTypedWord; 
+                    
+                    // 5. Rerender immediately to show the change
+                    renderWords();
+                    
+                    // 6. Update stats (WPM/Accuracy) now that keystrokes have changed
+                    const timeElapsed = Math.floor((Date.now() - state.startTime) / 1000);
+                    updateStats(timeElapsed);
+                    
+                    // Important: Focus is still on the input field from the start
+                }
+            }
+        });
+
+        /**
+         * Helper function to check word perfection strictly for WPM calculation logic.
+         * @param {string} typedWord 
+         * @param {string} targetWord 
+         * @returns {boolean}
+         */
+        function isWordPerfectForWPM(typedWord, targetWord, index) {
+            if (typedWord.length !== targetWord.length) {
+                return false;
+            }
+            
+            for (let j = 0; j < targetWord.length; j++) {
+                if (targetWord[j] !== typedWord[j]) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        /**
+         * Recalculates Accuracy based on a character-by-character comparison
+         * from the start of the test to the current input position.
+         * Accuracy = (Total Correct Character Matches) / (Total Gross Keystrokes Made)
+         * Returns an object { accuracy: number, correctChars: number, totalGrossKeystrokes: number }
+         */
+        function calculateCurrentAccuracy() {
+            let correctChars = 0;
+            let totalGrossKeystrokes = 0; 
+            const isWordMode = state.timeLimit === 0;
+            const finalWordIndex = state.words.length - 1;
+
+            // 1. Check completed words (stored in state.typedWords)
+            for (let i = 0; i < state.typedWords.length; i++) {
+                const targetWord = state.words[i];
+                const typedWord = state.typedWords[i];
+
+                // Check if this is the final word that triggered test completion in word mode.
+                const isFinalCompletedWord = (i === finalWordIndex) && (state.status === 'finished') && isWordMode;
+
+                // For all completed words: Gross keystrokes = typed word length + 1 (for the space)
+                // Exception: Final word in word mode completed has no required space.
+                const spaceCount = isFinalCompletedWord ? 0 : 1; 
+
+                totalGrossKeystrokes += typedWord.length + spaceCount; 
+
+                // Track character matches
+                let wordMatch = true;
+                for (let j = 0; j < Math.min(targetWord.length, typedWord.length); j++) {
+                    if (targetWord[j] === typedWord[j]) {
+                        correctChars++;
+                    } else {
+                        wordMatch = false; 
+                    }
+                }
+                
+                // Credit for the space (only if the word was perfect and space was required)
+                // Note: The typed space is implicit in the logic above.
+                if (wordMatch && targetWord.length === typedWord.length && !isFinalCompletedWord) {
+                    correctChars++; 
+                }
+            }
+
+            // 2. Check the current (unfinished) word (from $input.value) - Only relevant if test is NOT finished
+            if (state.status !== 'finished' && state.currentWordIndex < state.words.length) {
+                const targetWord = state.words[state.currentWordIndex];
+                const typedWord = $input.value;
+
+                totalGrossKeystrokes += typedWord.length; 
+
+                for (let j = 0; j < typedWord.length; j++) {
+                    // Only count correct if the typed char matches the target char within bounds
+                    if (j < targetWord.length && targetWord[j] === typedWord[j]) {
+                        correctChars++;
+                    }
+                }
+            }
+            
+            // NOTE: Accuracy is calculated based on characters typed / characters that match.
+            const accuracy = totalGrossKeystrokes > 0 
+                ? Math.round((correctChars / totalGrossKeystrokes) * 100)
+                : 100;
+
+            return { accuracy, correctChars, totalGrossKeystrokes };
+        }
+
+        /**
+         * Calculates WPM and Accuracy based on final metrics.
+         */
+        function calculateFinalMetrics() {
+             // Calculate time down to the nearest second
+             const totalTimeSeconds = state.timeLimit > 0 
+                ? state.timeLimit 
+                : Math.max(1, Math.ceil((Date.now() - state.startTime) / 1000));
+            
+            // Final WPM uses only the stored totalPerfectKeystrokes
+            const timeMinutes = totalTimeSeconds / 60;
+            const netWPM = timeMinutes > 0 ? Math.round(((state.totalPerfectKeystrokes / 5) / timeMinutes)) : 0;
+            
+            // Final Accuracy uses the new total comparison method
+            const { accuracy } = calculateCurrentAccuracy();
+            
+            // If WPM is 0, accuracy must be 0 
+            let finalAccuracy;
+            if (netWPM === 0) {
+                finalAccuracy = 0;
+            } else {
+                finalAccuracy = accuracy;
+            }
+
+            return {
+                wpm: netWPM,
+                accuracy: finalAccuracy,
+                time: totalTimeSeconds
+            };
+        }
+        
+        /**
+         * Draws the WPM and Accuracy progression line chart using Chart.js.
+         * @param {Array<Object>} data - Array of {time, wpm, accuracy} objects.
+         */
+        function drawWpmChart(data) {
+            const ctx = document.getElementById('wpm-chart').getContext('2d');
+            
+            if (wpmChartInstance) {
+                wpmChartInstance.destroy();
+            }
+
+            // Prepare data for Chart.js
+            const wpmData = data.map(d => ({ x: d.time, y: d.wpm }));
+            const accuracyData = data.map(d => ({ x: d.time, y: d.accuracy }));
+
+            const maxWpm = Math.max(...data.map(d => d.wpm), 10);
+            const finalTime = wpmData.length > 0 ? wpmData[wpmData.length - 1].x : 1;
+            const maxTime = state.timeLimit > 0 ? state.timeLimit : finalTime;
+            
+            wpmChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    datasets: [
+                        {
+                            label: 'WPM',
+                            data: wpmData,
+                            borderColor: '#6ee7b7', // green-300
+                            backgroundColor: 'rgba(110, 230, 183, 0.1)',
+                            borderWidth: 2,
+                            pointRadius: 4,
+                            pointBackgroundColor: '#6ee7b7',
+                            tension: 0.3, 
+                            fill: true,
+                            yAxisID: 'y' // Primary Y-axis
+                        },
+                        {
+                            label: 'Accuracy',
+                            data: accuracyData,
+                            borderColor: '#38bdf8', // sky-400 (bright blue)
+                            backgroundColor: 'rgba(56, 189, 248, 0.1)',
+                            borderWidth: 2,
+                            pointRadius: 4,
+                            pointBackgroundColor: '#38bdf8',
+                            tension: 0.3,
+                            fill: false,
+                            yAxisID: 'y1' // Secondary Y-axis
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    animation: { duration: 500 },
+                    parsing: false, 
+                    // FIX: Increased bottom/right padding to prevent axis labels cutoff
+                    layout: { padding: { top: 10, bottom: 20, left: 0, right: 10 } },
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top',
+                            labels: {
+                                color: '#9ca3af', // Gray-400
+                                usePointStyle: true,
+                            }
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false,
+                            backgroundColor: '#374151',
+                            titleColor: '#f9fafb',
+                            bodyColor: '#e5e7eb',
+                            borderColor: '#4b5563',
+                            borderWidth: 1,
+                            cornerRadius: 6,
+                            callbacks: {
+                                title: (items) => `Time: ${items[0].parsed.x}s`,
+                                label: (item) => {
+                                    if (item.datasetIndex === 0) return `WPM: ${item.parsed.y}`;
+                                    if (item.datasetIndex === 1) return `Accuracy: ${item.parsed.y}%`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            type: 'linear',
+                            min: 1, 
+                            max: maxTime,
+                            title: { display: true, text: 'Time (s)', color: '#9ca3af' },
+                            grid: { color: '#374151', drawBorder: true, borderColor: '#4b5563' },
+                            ticks: { color: '#9ca3af', stepSize: 1, maxTicksLimit: 8, maxRotation: 0, minRotation: 0 }
+                        },
+                        y: { // WPM Axis (Left)
+                            min: 0,
+                            max: maxWpm + 10,
+                            title: { display: true, text: 'WPM', color: '#6ee7b7' }, // green-300
+                            grid: { color: '#374151', drawBorder: true, borderColor: '#4b5563' },
+                            ticks: { color: '#6ee7b7' }
+                        },
+                        y1: { // Accuracy Axis (Right)
+                            position: 'right', // Place on the right side
+                            min: 0,
+                            max: 100, // Accuracy is always 0-100%
+                            title: { display: true, text: 'Accuracy (%)', color: '#38bdf8' }, // sky-400
+                            grid: { drawOnChartArea: false }, // Only draw for WPM axis
+                            ticks: { color: '#38bdf8' }
+                        }
+                    }
+                }
+            });
+        }
+        
+        /**
+         * Stops the timer and calculates final results.
+         */
+        function endTest() {
+            clearInterval(state.timer);
+            state.timer = null;
+            state.status = 'finished';
+            
+            $input.disabled = true;
+            $cursor.style.opacity = '0';
+            $restartButton.disabled = false;
+            
+            const metrics = calculateFinalMetrics();
+
+            // --- GUARANTEED FINAL POINT RECORDING ---
+            const finalTime = metrics.time;
+            const finalWpm = metrics.wpm; 
+            const finalAccuracy = metrics.accuracy;
+            const lastEntry = state.wpmHistory[state.wpmHistory.length - 1];
+
+            // Push the final calculated WPM/Accuracy to the history at the final time.
+            if (!lastEntry || lastEntry.time < finalTime) {
+                state.wpmHistory.push({ time: finalTime, wpm: finalWpm, accuracy: finalAccuracy });
+            }
+            // --- END FINAL POINT RECORDING ---
+
+            // Display results
+            $wpmDisplay.textContent = `${metrics.wpm} WPM`;
+            $accuracyDisplay.textContent = `${metrics.accuracy}%`; // Update live meter
+            document.getElementById('final-wpm').textContent = metrics.wpm;
+            document.getElementById('final-accuracy').textContent = `${metrics.accuracy}%`;
+            
+            // Swap containers (Hide word container and show results panel)
+            $wordContainer.classList.add('hidden'); 
+            $resultsPanel.classList.remove('hidden');
+
+            // Draw the chart after a short delay to ensure the results panel dimensions are calculated by the DOM
+            setTimeout(() => {
+                drawWpmChart(state.wpmHistory);
+            }, 50);
+            
+            // Re-focus for Enter/Tab to reset
+            $input.focus(); 
+        }
+
+        /**
+         * Updates the WPM and Accuracy displays for the status bar and records history.
+         * @param {number} timeElapsed - The time elapsed in seconds.
+         */
+        function updateStats(timeElapsed) {
+            const timeMinutes = timeElapsed / 60;
+            
+            // --- 1. WPM CALCULATION ---
+            const currentPerfect = state.totalPerfectKeystrokes; 
+            let wpm = 0;
+            
+            if (timeMinutes > 0) {
+                // Standard WPM calculation: (Perfect Word Characters / 5) / Time in minutes
+                wpm = Math.round((currentPerfect / 5) / timeMinutes);
+            }
+            $wpmDisplay.textContent = `${wpm} WPM`;
+            
+            // --- 2. ACCURACY CALCULATION (NEW: Compares from the start) ---
+            const { accuracy: liveAccuracy } = calculateCurrentAccuracy();
+            
+            // If WPM is 0, accuracy must be 0 
+            let displayedAccuracy;
+            if (wpm === 0) {
+                displayedAccuracy = 0;
+            } else {
+                displayedAccuracy = liveAccuracy;
+            }
+                
+            $accuracyDisplay.textContent = `${displayedAccuracy}%`;
+
+            // --- 3. WPM/ACCURACY HISTORY RECORDING ---
+            if (timeElapsed > 0) {
+                const lastEntry = state.wpmHistory[state.wpmHistory.length - 1];
+                // Only record if it's a new second and if the test is currently active
+                if ((!lastEntry || lastEntry.time < timeElapsed) && state.status === 'typing') {
+                     state.wpmHistory.push({ time: timeElapsed, wpm: wpm, accuracy: displayedAccuracy });
+                }
+            }
+        }
+
+        /**
+         * Handles the logic when the spacebar is pressed, advancing to the next word.
+         * Stores the typed word in state.typedWords for global accuracy calculation.
+         * @param {string} typedWord - The word typed by the user, WITHOUT the trailing space.
+         */
+        function advanceWord(typedWord) {
+            const currentWord = state.words[state.currentWordIndex];
+            const targetLength = currentWord.length;
+
+            // 1. Check for word perfection (Strict requirement for WPM credit)
+            const isPerfect = isWordPerfectForWPM(typedWord, currentWord, state.currentWordIndex);
+            
+            // 2. WPM LOGIC (ADJUSTING TOTAL PERFECT KEYSTROKES)
+            if (isPerfect) {
+                // Determine if this is the final word in word mode
+                const isFinalWord = state.timeLimit === 0 && state.currentWordIndex === state.words.length - 1;
+
+                // Add word length
+                state.totalPerfectKeystrokes += targetLength; 
+                
+                // Add 1 for the space, but only if it's NOT the final word
+                if (!isFinalWord) {
+                    state.totalPerfectKeystrokes += 1; 
+                }
+            } 
+
+            // 3. Store the typed word for the global accuracy calculation
+            state.typedWords.push(typedWord);
+
+            // 4. Advance word logic
+            if (state.currentWordIndex < state.words.length - 1) {
+                state.currentWordIndex++;
+            } else {
+                // Last word completed
+                if (state.timeLimit === 0) { 
+                    // This is the trigger for word-mode completion
+                    state.currentWordIndex++; // Important: Move past the final word index
+                    // End test is handled by handleInput right after this call
+                    return;
+                }
+            }
+            // Move cursor/render after advancement
+        }
+
+        /**
+         * Initializes or resets the entire typing test.
+         */
+        async function initTest() {
+            // Reset all state
+            state.status = 'ready';
+            clearInterval(state.timer);
+            state.timer = null;
+            state.currentWordIndex = 0;
+            state.totalPerfectKeystrokes = 0; 
+            state.typedWords = []; // Reset typed words array
+            state.startTime = 0;
+            state.timeLeft = state.timeLimit > 0 ? state.timeLimit : 0;
+            state.wpmHistory = []; // Clear history for new test
+            
+            // Destroy the chart instance if it exists
+            if (wpmChartInstance) {
+                wpmChartInstance.destroy();
+                wpmChartInstance = null;
+            }
+
+            $input.value = '';
+            $input.disabled = false;
+            $timerDisplay.textContent = state.timeLimit > 0 ? `${state.timeLimit}s` : '0s';
+            $wpmDisplay.textContent = '0 WPM';
+            $accuracyDisplay.textContent = '100%'; // Default accuracy at start
+            
+            // Show word container and hide results panel
+            $wordContainer.classList.remove('hidden');
+            $resultsPanel.classList.add('hidden');
+            
+            $wordDisplay.scrollTop = 0; // Reset scroll
+            $restartButton.disabled = true;
+
+            // Determine word count based on mode
+            let wordCountToGenerate;
+            if (state.timeLimit > 0) {
+                // Time mode needs a large buffer of words
+                wordCountToGenerate = 100; 
+            } else {
+                wordCountToGenerate = state.wordCount;
+            }
+            
+            state.words = generateWords(wordCountToGenerate);
+            
+            renderWords();
+            $input.focus();
+        }
+
+        /**
+         * Renders the UI controls (word and time options).
+         */
+        function renderOptions() {
+            const baseClass = "px-3 py-2 rounded-lg font-semibold transition-all duration-200 text-sm md:text-base whitespace-nowrap";
+            const activeClass = "bg-gray-600 text-gray-50 ring-2 ring-gray-400";
+            const inactiveClass = "bg-gray-700/50 text-gray-400 hover:bg-gray-700 hover:text-gray-200";
+            
+            // 1. Render Word Options
+            let wordHtml = wordOptions.map(count => {
+                // Active if in word mode (state.timeLimit === 0) AND matching word count
+                const isActive = state.timeLimit === 0 && state.wordCount === count;
+                return `<button data-type="word" data-value="${count}" class="${baseClass} ${isActive ? activeClass : inactiveClass}">${count}</button>`;
+            }).join('');
+            $wordOptions.innerHTML = wordHtml;
+
+            // 2. Render Time Options
+            let timeHtml = timeOptions.map(time => {
+                // Active if in time mode (state.timeLimit > 0) AND matching time limit
+                const isActive = state.timeLimit === time;
+                return `<button data-type="time" data-value="${time}" class="${baseClass} ${isActive ? activeClass : inactiveClass}">${time}s</button>`;
+            }).join('');
+            $timeOptions.innerHTML = timeHtml;
+        }
+
+        // --- Event Listeners ---
+
+        document.addEventListener('click', (e) => {
+            const btn = e.target.closest('button');
+            if (btn) {
+                const type = btn.getAttribute('data-type');
+                const value = btn.getAttribute('data-value'); 
+                const numericValue = parseInt(value);
+
+                if (type === 'word') {
+                    let changed = false;
+                    // Switch to word mode (time must be 0)
+                    if (state.timeLimit !== 0 || state.wordCount !== numericValue) {
+                        state.wordCount = numericValue;
+                        state.timeLimit = 0; 
+                        changed = true;
+                    }
+                    if (changed) {
+                        renderOptions();
+                        initTest();
+                    }
+                } else if (type === 'time') {
+                    let changed = false;
+                    // Switch to preset time mode
+                    if (state.timeLimit !== numericValue) {
+                        state.timeLimit = numericValue;
+                        state.wordCount = 0; // Word count is ignored in time mode
+                        changed = true;
+                    }
+                    if (changed) {
+                        renderOptions();
+                        initTest();
+                    }
+                }
+            }
+        });
+        
+        $restartButton.addEventListener('click', () => {
+             initTest();
+        });
+
+        // Refocus the invisible input when the user clicks the visible word area
+        $wordDisplay.addEventListener('click', () => {
+            if (state.status !== 'finished') {
+                $input.focus();
+            }
+        });
+
+        $input.addEventListener('input', handleInput);
+        
+        // Initialize the application
+        window.onload = () => {
+            // Start on the 10-word preset (Word mode)
+            state.wordCount = 10; 
+            state.timeLimit = 0; 
+
+            // Replace lucide icons with SVG elements
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+
+            renderOptions();
+            initTest();
+        };
+
+    </script>
+
+
+
+</body></html>
